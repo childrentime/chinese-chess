@@ -1,0 +1,30 @@
+/* 基本重置和Phaser容器样式 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'SimHei', Arial, sans-serif;
+    background: #FFFFFF;
+    overflow: hidden; /* 防止滚动 */
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFFFFF;
+}
+
+/* Phaser canvas样式 */
+canvas {
+    display: block;
+    margin: 0 auto;
+    max-width: 100vw;
+    max-height: 100vh;
+    object-fit: contain;
+}
